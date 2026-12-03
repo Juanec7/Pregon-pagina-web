@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Métricas">
+  <rect width="300" height="300" fill="#d93b2b"/>
+  <rect x="96" y="160" width="26" height="52" fill="#f2f2ef"/><rect x="136" y="128" width="26" height="84" fill="#f2b705"/><rect x="176" y="98" width="26" height="114" fill="#f2f2ef"/>
+  <rect x="0" y="228" width="300" height="72" fill="#16223c"/>
+  <text x="20" y="256" font-family="Arial Black, Impact, sans-serif" font-size="19" fill="#f2f2ef">Métricas</text>
+  <text x="20" y="280" font-family="Arial, sans-serif" font-size="14" fill="#f2b705">Qué medir cada mes</text>
+</svg>

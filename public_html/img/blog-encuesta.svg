@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Encuestas">
+  <rect width="300" height="300" fill="#2f6d6b"/>
+  <circle cx="144" cy="140" r="48" fill="none" stroke="#f2f2ef" stroke-width="14"/><rect x="176" y="172" width="46" height="14" fill="#f2b705" transform="rotate(45 176 172)"/>
+  <rect x="0" y="228" width="300" height="72" fill="#16223c"/>
+  <text x="20" y="256" font-family="Arial Black, Impact, sans-serif" font-size="19" fill="#f2f2ef">Encuestas</text>
+  <text x="20" y="280" font-family="Arial, sans-serif" font-size="14" fill="#f2b705">Antes de diseñar</text>
+</svg>

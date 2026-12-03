@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agencia de publicidad y marketing en Arequipa: campañas, diseño gráfico, estudios de mercado y merchandising.">
+  <meta name="keywords" content="publicidad, marketing, diseño gráfico, artes gráficas, estudios de mercado, merchandising, Arequipa">
+  <meta name="author" content="Agencia Pregón">
+  <title>Pregón | Agencia de publicidad y marketing en Arequipa</title>
+
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ ENCABEZADO CON MENÚ ============ -->
+  <header class="cabecera">
+
+    <!-- Marquesina de anuncios (etiqueta marquee, primera entrega) -->
+    <div class="cintillo">
+      <marquee behavior="scroll" direction="left" scrollamount="5">
+        Plan Fiestas Patrias con 20% de descuento &nbsp;·&nbsp; Estudios de mercado con trabajo de campo en 4 regiones &nbsp;·&nbsp; Atención de lunes a viernes de 9:00 a 18:00 &nbsp;·&nbsp; Escríbenos a hola@pregon.pe
+      </marquee>
+    </div>
+
+    <div class="contenedor cabecera-fila">
+
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="Logotipo de la agencia Pregón" width="170" height="51">
+      </a>
+
+      <input type="checkbox" id="menu-check" class="menu-check">
+      <label for="menu-check" class="menu-boton" aria-label="Abrir o cerrar el menú">
+        <span class="linea-1"></span>
+        <span class="linea-2"></span>
+        <span class="linea-3"></span>
+      </label>
+
+      <nav class="menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" class="activo">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="trabajos.html">Trabajos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="contacto.html" class="menu-destacado">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ PORTADA ============ -->
+    <section class="portada">
+      <div class="contenedor portada-fila">
+
+        <div class="portada-texto">
+          <h1>Anunciamos tu marca donde la gente sí mira.</h1>
+          <p class="entrada">
+            Somos una agencia de publicidad y marketing en Arequipa. Planificamos
+            la campaña, diseñamos las piezas, medimos qué piensa tu público y
+            producimos el material que llega a sus manos.
+          </p>
+          <!-- Botones de llamado a la acción (CTA) -->
+          <p class="acciones">
+            <a class="boton boton-pulso" href="contacto.html">Pide una propuesta</a>
+            <a class="boton boton-linea" href="servicios.html">Ver servicios</a>
+          </p>
+        </div>
+
+        <!-- Afiche construido solo con CSS -->
+        <div class="afiche" role="img" aria-label="Afiche publicitario con el lema: se busca gente que hable de tu marca">
+          <p class="afiche-linea1">Se busca</p>
+          <p class="afiche-linea2">gente que hable</p>
+          <p class="afiche-linea3">de tu marca</p>
+          <p class="afiche-pie">Pregón · Arequipa · desde 2016</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CIFRAS ============ -->
+    <section class="cifras">
+      <div class="contenedor cifras-fila">
+        <p><strong>+120</strong> campañas publicadas</p>
+        <p><strong>38</strong> marcas acompañadas</p>
+        <p><strong>9</strong> años en el mercado</p>
+        <p><strong>4</strong> regiones cubiertas</p>
+      </div>
+    </section>
+
+    <!-- ============ BANNER PUBLICITARIO ============ -->
+    <section class="bloque bloque-corto">
+      <div class="contenedor">
+        <!-- Imagen responsive: en celulares se carga una versión vertical del banner -->
+        <a href="planes.html">
+          <picture>
+            <source media="(max-width: 600px)" srcset="img/banner-campana-movil.svg">
+            <img class="banner" src="img/banner-campana.svg" alt="Banner del plan Fiestas Patrias con 20% de descuento" width="960" height="200">
+          </picture>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ CUERPO CON BARRA LATERAL ============ -->
+    <section class="bloque">
+      <div class="contenedor con-lateral">
+
+        <!-- Contenido del sitio web -->
+        <div class="columna-principal">
+          <h2>Publicidad y marketing bajo un mismo techo</h2>
+          <p>
+            Trabajamos con empresas medianas y pequeñas del sur del país que
+            necesitan una campaña completa sin contratar cinco proveedores
+            distintos. Un mismo equipo se encarga de la idea, del diseño, de la
+            investigación y de la producción.
+          </p>
+          <p>
+            Cada propuesta empieza con una pregunta simple:<br>
+            ¿a quién le vas a hablar y qué quieres que haga después de verte?
+          </p>
+
+          <div class="rejilla">
+            <article class="tarjeta tarjeta-principal">
+              <img class="icono" src="img/iconos/publicidad.svg" alt="" width="56" height="56">
+              <h3>Agencia de publicidad</h3>
+              <p>Concepto creativo, plan de medios y producción para radio, televisión local, vía pública y punto de venta.</p>
+              <p><a href="servicios.html">Ver el detalle</a></p>
+            </article>
+
+            <article class="tarjeta tarjeta-principal">
+              <img class="icono" src="img/iconos/marketing.svg" alt="" width="56" height="56">
+              <h3>Marketing</h3>
+              <p>Trabajo mensual sobre la marca: contenidos, redes sociales, correo y campañas pagadas, con reporte de resultados.</p>
+              <p><a href="servicios.html">Ver el detalle</a></p>
+            </article>
+
+            <article class="tarjeta">
+              <img class="icono" src="img/iconos/diseno.svg" alt="" width="56" height="56">
+              <h3>Diseño y artes gráficas</h3>
+              <p>Identidad visual, empaques, catálogos y material listo para imprenta.</p>
+            </article>
+
+            <article class="tarjeta">
+              <img class="icono" src="img/iconos/estudios.svg" alt="" width="56" height="56">
+              <h3>Estudios de mercado</h3>
+              <p>Encuestas, entrevistas y focus group para decidir con datos.</p>
+            </article>
+
+            <article class="tarjeta">
+              <img class="icono" src="img/iconos/merchandising.svg" alt="" width="56" height="56">
+              <h3>Merchandising</h3>
+              <p>Material POP, exhibidores, uniformes y artículos de marca.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- ============ BARRA LATERAL ============ -->
+        <aside class="lateral">
+          <h3>Contenido destacado</h3>
+          <ul class="lateral-lista">
+            <li><a href="blog.html">Cómo armar un plan de medios con poco presupuesto</a></li>
+            <li><a href="blog.html">Cinco preguntas para tu próxima encuesta</a></li>
+            <li><a href="trabajos.html">Caso Panadería El Molino</a></li>
+            <li><a href="planes.html">Compara nuestros planes</a></li>
+            <li><a href="equipo.html">Conoce al equipo</a></li>
+          </ul>
+
+          <h3>Atención rápida</h3>
+          <p class="lateral-texto">
+            Lunes a viernes<br>
+            9:00 a 18:00
+          </p>
+          <p><a class="boton boton-chico" href="contacto.html">Escríbenos ahora</a></p>
+
+          <h3>Boletín mensual</h3>
+          <!-- Formulario de suscripción -->
+          <form class="form-lateral" action="#" method="post">
+            <p class="campo">
+              <label for="correo-boletin">Tu correo</label>
+              <input type="email" id="correo-boletin" name="correo" placeholder="nombre@empresa.pe" required>
+            </p>
+            <p class="campo campo-botones">
+              <button type="submit" class="boton boton-chico">Suscribirme</button>
+            </p>
+          </form>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ============ MULTIMEDIA ============ -->
+    <section class="bloque bloque-oscuro">
+      <div class="contenedor">
+        <h2>Nuestro spot institucional</h2>
+        <p class="bajada">Video y jingle producidos por el equipo de Pregón.</p>
+
+        <div class="multimedia">
+          <figure class="multimedia-video">
+            <video controls poster="img/banner-campana.svg">
+              <source src="video/video.mp4" type="video/mp4">
+              Tu navegador no admite la etiqueta de video.
+            </video>
+            <figcaption>Spot institucional, 8 segundos.</figcaption>
+          </figure>
+
+          <div class="multimedia-audio">
+            <h3>Jingle para radio</h3>
+            <p>La versión corta que usamos en las cuñas de 20 segundos.</p>
+            <audio controls>
+              <source src="audio/so.mp3" type="audio/mpeg">
+              Tu navegador no admite la etiqueta de audio.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloque bloque-claro">
+      <div class="contenedor cta">
+        <h2>¿Empezamos con tu campaña?</h2>
+        <p>Cuéntanos qué vendes y en dos días tienes una propuesta con costos.</p>
+        <p class="acciones acciones-centro">
+          <a class="boton" href="contacto.html">Solicitar propuesta</a>
+          <a class="boton boton-oscuro" href="clientes.html">Registrarme como cliente</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-rejilla">
+
+      <div>
+        <h3>Pregón</h3>
+        <p>
+          Agencia de publicidad y marketing.<br>
+          Av. Ejército 500, Yanahuara<br>
+          Arequipa, Perú
+        </p>
+        <p class="pie-nota">
+          hola@pregon.pe<br>
+          (054) 123 456
+        </p>
+        <p class="redes">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener"><img src="img/red-facebook.svg" alt="Facebook de Pregón" width="34" height="34"></a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener"><img src="img/red-instagram.svg" alt="Instagram de Pregón" width="34" height="34"></a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener"><img src="img/red-tiktok.svg" alt="TikTok de Pregón" width="34" height="34"></a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener"><img src="img/red-youtube.svg" alt="Canal de YouTube de Pregón" width="34" height="34"></a>
+        </p>
+      </div>
+
+      <div>
+        <h3>Mapa del sitio</h3>
+        <ul class="pie-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="trabajos.html">Trabajos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Atención al cliente</h3>
+        <ul class="pie-lista">
+          <li><a href="clientes.html">Registro de clientes</a></li>
+          <li><a href="reclamos.html">Libro de reclamaciones</a></li>
+          <li><a href="recursos.html">Tarifario (versión con frames)</a></li>
+          <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+          <li><a href="cotizador.html">Cotizador en línea</a></li>
+          <li><a href="tu-visita.html">Tu visita</a></li>
+          <li><a href="gestion.html">Panel de gestión</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Enlaces de interés</h3>
+        <!-- Enlaces externos: se abren en una pestaña nueva -->
+        <ul class="pie-lista">
+          <li><a href="https://www.inei.gob.pe" target="_blank" rel="noopener">INEI — estadísticas del Perú</a></li>
+          <li><a href="https://www.indecopi.gob.pe" target="_blank" rel="noopener">Indecopi — protección al consumidor</a></li>
+          <li><a href="https://www.produce.gob.pe" target="_blank" rel="noopener">Ministerio de la Producción</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="contenedor pie-final">
+      <p>Pregón · Arequipa, Perú · Sitio académico · Taller de Programación Web · UTP</p>
+    </div>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>

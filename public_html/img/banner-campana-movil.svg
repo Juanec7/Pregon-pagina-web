@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Banner del plan Fiestas Patrias para celulares">
+<rect width="480" height="300" fill="#16223c"/>
+  <rect x="0" y="0" width="12" height="300" fill="#d93b2b"/>
+  <circle cx="390" cy="210" r="70" fill="#d93b2b"/><circle cx="390" cy="210" r="48" fill="#f2b705"/>
+  <text x="390" y="206" font-family="Arial Black, Impact, sans-serif" font-size="26" fill="#16223c" text-anchor="middle">-20%</text>
+  <text x="390" y="230" font-family="Arial, sans-serif" font-size="12" fill="#16223c" text-anchor="middle">hasta el 30/07</text>
+  <text x="36" y="64" font-family="Arial Black, Impact, sans-serif" font-size="32" fill="#f2f2ef">Plan Fiestas</text>
+  <text x="36" y="102" font-family="Arial Black, Impact, sans-serif" font-size="32" fill="#f2f2ef">Patrias</text>
+  <text x="36" y="146" font-family="Arial, sans-serif" font-size="18" fill="#f2b705">Spot de radio + 3 paneles</text>
+  <text x="36" y="172" font-family="Arial, sans-serif" font-size="18" fill="#f2b705">+ redes por un mes</text>
+  <text x="36" y="220" font-family="Arial, sans-serif" font-size="14" fill="#b6c0d4">Cupos limitados</text>
+</svg>

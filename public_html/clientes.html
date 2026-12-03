@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <!-- Meta tags básicos -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registro de clientes de la agencia Pregón y beneficios por modalidad de contrato.">
+  <meta name="keywords" content="publicidad, marketing, diseño gráfico, artes gráficas, estudios de mercado, merchandising, Arequipa">
+  <meta name="author" content="Agencia Pregón">
+  <title>Clientes | Pregón</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+
+    <div class="cintillo">
+      <marquee behavior="scroll" direction="left" scrollamount="5">
+        Plan Fiestas Patrias con 20% de descuento &nbsp;·&nbsp; Estudios de mercado con trabajo de campo en 4 regiones &nbsp;·&nbsp; Atención de lunes a viernes de 9:00 a 18:00 &nbsp;·&nbsp; Escríbenos a hola@pregon.pe
+      </marquee>
+    </div>
+
+    <div class="contenedor cabecera-fila">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="Logotipo de la agencia Pregón" width="170" height="51">
+      </a>
+
+      <input type="checkbox" id="menu-check" class="menu-check">
+      <label for="menu-check" class="menu-boton" aria-label="Abrir o cerrar el menú">
+        <span class="linea-1"></span>
+        <span class="linea-2"></span>
+        <span class="linea-3"></span>
+      </label>
+
+      <nav class="menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="trabajos.html">Trabajos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="contacto.html" class="menu-destacado">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="encabezado-pagina">
+      <div class="contenedor">
+        <h1>Clientes</h1>
+        <p class="entrada">
+          Registra tu empresa para recibir cotizaciones con precio preferente y el
+          reporte mensual de tu categoría.
+        </p>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <div class="contenedor con-lateral">
+
+        <div class="columna-principal">
+          <h2>Ficha de registro</h2>
+          <p>Los campos marcados como obligatorios se validan con HTML5, sin JavaScript.</p>
+
+          <!-- Formulario de registro de clientes -->
+          <form class="formulario" action="#" method="post">
+
+            <fieldset>
+              <legend>Datos de la empresa</legend>
+
+              <p class="campo">
+                <label for="razon">Razón social</label>
+                <input type="text" id="razon" name="razon" required>
+              </p>
+
+              <p class="campo">
+                <label for="ruc">RUC</label>
+                <input type="text" id="ruc" name="ruc" pattern="[0-9]{11}" maxlength="11" placeholder="11 dígitos" required>
+              </p>
+
+              <p class="campo">
+                <label for="rubro">Rubro de la empresa</label>
+                <select id="rubro" name="rubro">
+                  <option value="alimentos">Alimentos y bebidas</option>
+                  <option value="salud">Salud</option>
+                  <option value="educacion">Educación</option>
+                  <option value="comercio">Comercio y retail</option>
+                  <option value="servicios">Servicios</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </p>
+
+              <p class="campo">
+                <label for="trabajadores">Número de trabajadores</label>
+                <input type="number" id="trabajadores" name="trabajadores" min="1" max="500" value="10">
+              </p>
+            </fieldset>
+
+            <fieldset>
+              <legend>Persona de contacto</legend>
+
+              <p class="campo">
+                <label for="contacto-nombre">Nombre y apellido</label>
+                <input type="text" id="contacto-nombre" name="contacto" required>
+              </p>
+
+              <p class="campo">
+                <label for="cargo">Cargo</label>
+                <input type="text" id="cargo" name="cargo">
+              </p>
+
+              <p class="campo">
+                <label for="correo-cliente">Correo electrónico</label>
+                <input type="email" id="correo-cliente" name="correo" required>
+              </p>
+
+              <p class="campo">
+                <label for="fono">Teléfono o celular</label>
+                <input type="tel" id="fono" name="telefono">
+              </p>
+            </fieldset>
+
+            <fieldset>
+              <legend>Servicios de interés</legend>
+
+              <!-- Controles de selección múltiple -->
+              <p class="campo campo-linea"><input type="checkbox" id="s1" name="servicios" value="publicidad"><label for="s1">Agencia de publicidad</label></p>
+              <p class="campo campo-linea"><input type="checkbox" id="s2" name="servicios" value="marketing"><label for="s2">Marketing</label></p>
+              <p class="campo campo-linea"><input type="checkbox" id="s3" name="servicios" value="diseno"><label for="s3">Diseño y artes gráficas</label></p>
+              <p class="campo campo-linea"><input type="checkbox" id="s4" name="servicios" value="estudios"><label for="s4">Estudios de mercado</label></p>
+              <p class="campo campo-linea"><input type="checkbox" id="s5" name="servicios" value="merchandising"><label for="s5">Merchandising</label></p>
+
+              <p class="campo">
+                <label for="inicio">Fecha estimada de inicio</label>
+                <input type="date" id="inicio" name="inicio">
+              </p>
+
+              <p class="campo">
+                <label for="logo-actual">Adjunta tu logotipo actual (opcional)</label>
+                <input type="file" id="logo-actual" name="logo" accept="image/*">
+              </p>
+
+              <p class="campo campo-linea">
+                <input type="checkbox" id="acepto-cliente" name="acepto" required>
+                <label for="acepto-cliente">Autorizo el uso de mis datos para elaborar la propuesta.</label>
+              </p>
+            </fieldset>
+
+            <p class="campo campo-botones">
+              <button type="submit" class="boton">Registrar empresa</button>
+              <button type="reset" class="boton boton-linea-oscura">Limpiar formulario</button>
+            </p>
+          </form>
+        </div>
+
+        <aside class="lateral">
+          <h3>Clientes que confían</h3>
+          <ul class="lateral-lista">
+            <li>Panadería El Molino</li>
+            <li>Clínica Santa Rosa</li>
+            <li>Textiles Misti</li>
+            <li>Ferretería Andina</li>
+          </ul>
+
+          <h3>¿Tuviste un problema?</h3>
+          <p class="lateral-texto">Registra tu queja o reclamo y lo atendemos en 15 días hábiles.</p>
+          <p><a class="boton boton-chico" href="reclamos.html">Ir a reclamos</a></p>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- ============ TABLA DE BENEFICIOS ============ -->
+    <section class="bloque bloque-claro">
+      <div class="contenedor">
+        <h2>Beneficios por modalidad</h2>
+
+        <table class="tabla">
+          <caption>Comparación de beneficios entre las tres modalidades de contrato</caption>
+          <thead>
+            <tr>
+              <th scope="col">Beneficio</th>
+              <th scope="col">Proyecto</th>
+              <th scope="col">Campaña</th>
+              <th scope="col">Cuenta mensual</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Reporte de resultados</td><td>Al cierre</td><td>Quincenal</td><td>Mensual</td></tr>
+            <tr><td>Reuniones incluidas</td><td>2</td><td>5</td><td>Sin límite</td></tr>
+            <tr><td>Descuento en merchandising</td><td>—</td><td>5%</td><td>15%</td></tr>
+            <tr><td>Ejecutivo asignado</td><td>Compartido</td><td>Compartido</td><td>Exclusivo</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="pie">
+    <div class="contenedor pie-rejilla">
+
+      <div>
+        <h3>Pregón</h3>
+        <p>
+          Agencia de publicidad y marketing.<br>
+          Av. Ejército 500, Yanahuara<br>
+          Arequipa, Perú
+        </p>
+        <p class="pie-nota">
+          hola@pregon.pe<br>
+          (054) 123 456
+        </p>
+        <!-- Botones a redes sociales -->
+        <p class="redes">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener"><img src="img/red-facebook.svg" alt="Facebook de Pregón" width="34" height="34"></a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener"><img src="img/red-instagram.svg" alt="Instagram de Pregón" width="34" height="34"></a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener"><img src="img/red-tiktok.svg" alt="TikTok de Pregón" width="34" height="34"></a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener"><img src="img/red-youtube.svg" alt="Canal de YouTube de Pregón" width="34" height="34"></a>
+        </p>
+      </div>
+
+      <div>
+        <h3>Mapa del sitio</h3>
+        <!-- Enlaces internos a las 9 páginas principales -->
+        <ul class="pie-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="trabajos.html">Trabajos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Atención al cliente</h3>
+        <ul class="pie-lista">
+          <li><a href="clientes.html">Registro de clientes</a></li>
+          <li><a href="reclamos.html">Libro de reclamaciones</a></li>
+          <li><a href="recursos.html">Tarifario (versión con frames)</a></li>
+          <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+          <li><a href="cotizador.html">Cotizador en línea</a></li>
+          <li><a href="tu-visita.html">Tu visita</a></li>
+          <li><a href="gestion.html">Panel de gestión</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Enlaces de interés</h3>
+
+        <ul class="pie-lista">
+          <li><a href="https://www.inei.gob.pe" target="_blank" rel="noopener">INEI — estadísticas del Perú</a></li>
+          <li><a href="https://www.indecopi.gob.pe" target="_blank" rel="noopener">Indecopi — protección al consumidor</a></li>
+          <li><a href="https://www.produce.gob.pe" target="_blank" rel="noopener">Ministerio de la Producción</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="contenedor pie-final">
+      <p>Pregón · Arequipa, Perú · Sitio académico · Taller de Programación Web · UTP</p>
+    </div>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>

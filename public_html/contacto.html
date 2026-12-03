@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escríbenos para una propuesta de publicidad o marketing. Oficina en Yanahuara, Arequipa.">
+  <meta name="keywords" content="publicidad, marketing, diseño gráfico, artes gráficas, estudios de mercado, merchandising, Arequipa">
+  <meta name="author" content="Agencia Pregón">
+  <title>Contacto | Pregón</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+
+    <!-- Marquesina de anuncios (etiqueta marquee, primera entrega) -->
+    <div class="cintillo">
+      <marquee behavior="scroll" direction="left" scrollamount="5">
+        Plan Fiestas Patrias con 20% de descuento &nbsp;·&nbsp; Estudios de mercado con trabajo de campo en 4 regiones &nbsp;·&nbsp; Atención de lunes a viernes de 9:00 a 18:00 &nbsp;·&nbsp; Escríbenos a hola@pregon.pe
+      </marquee>
+    </div>
+
+    <div class="contenedor cabecera-fila">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="Logotipo de la agencia Pregón" width="170" height="51">
+      </a>
+
+      <input type="checkbox" id="menu-check" class="menu-check">
+      <label for="menu-check" class="menu-boton" aria-label="Abrir o cerrar el menú">
+        <span class="linea-1"></span>
+        <span class="linea-2"></span>
+        <span class="linea-3"></span>
+      </label>
+
+      <nav class="menu" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="trabajos.html">Trabajos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="contacto.html" class="menu-destacado activo">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="encabezado-pagina">
+      <div class="contenedor">
+        <h1>Cuéntanos qué necesitas</h1>
+        <p class="entrada">
+          Respondemos en menos de 24 horas hábiles con una propuesta de trabajo y
+          un rango de inversión.
+        </p>
+      </div>
+    </section>
+
+    <section class="bloque">
+      <div class="contenedor contacto-fila">
+
+        <!-- Información de contacto -->
+        <div class="contacto-datos">
+          <h2>Dónde encontrarnos</h2>
+          <ul class="datos">
+            <li><strong>Correo:</strong> hola@pregon.pe</li>
+            <li><strong>Teléfono:</strong> (054) 123 456</li>
+            <li><strong>Oficina:</strong> Av. Ejército 500, Yanahuara, Arequipa</li>
+            <li><strong>Horario:</strong> lunes a viernes, 9:00 a 18:00</li>
+          </ul>
+
+          <h3 class="subtitulo">Antes de escribir</h3>
+          <p>
+            Si ya tienes un presupuesto aproximado o una fecha de lanzamiento,
+            escríbelo en el mensaje.<br>
+            Con eso la primera propuesta llega mucho más afinada.
+          </p>
+
+          <p class="redes redes-oscuras">
+            <a href="https://www.facebook.com" target="_blank" rel="noopener"><img src="img/red-facebook.svg" alt="Facebook" width="34" height="34"></a>
+            <a href="https://www.instagram.com" target="_blank" rel="noopener"><img src="img/red-instagram.svg" alt="Instagram" width="34" height="34"></a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener"><img src="img/red-tiktok.svg" alt="TikTok" width="34" height="34"></a>
+          </p>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <form class="formulario" action="#" method="post">
+
+          <fieldset>
+            <legend>Tus datos</legend>
+
+            <p class="campo">
+              <label for="nombre">Nombre y apellido</label>
+              <input type="text" id="nombre" name="nombre" required>
+            </p>
+
+            <p class="campo">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" name="empresa">
+            </p>
+
+            <p class="campo">
+              <label for="correo">Correo electrónico</label>
+              <input type="email" id="correo" name="correo" required>
+            </p>
+
+            <p class="campo">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono">
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Tu consulta</legend>
+
+            <p class="campo">
+              <label for="servicio">Servicio que te interesa</label>
+              <select id="servicio" name="servicio">
+                <option value="publicidad">Agencia de publicidad</option>
+                <option value="marketing">Marketing</option>
+                <option value="diseno">Diseño y artes gráficas</option>
+                <option value="estudios">Estudios de mercado</option>
+                <option value="merchandising">Merchandising</option>
+              </select>
+            </p>
+
+            <p class="campo">
+              <label for="presupuesto">Presupuesto estimado</label>
+              <select id="presupuesto" name="presupuesto">
+                <option value="sin-definir">Aún no lo definimos</option>
+                <option value="bajo">Hasta S/ 3 000</option>
+                <option value="medio">S/ 3 000 a S/ 10 000</option>
+                <option value="alto">Más de S/ 10 000</option>
+              </select>
+            </p>
+
+            <p class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="5" minlength="20" required></textarea>
+            </p>
+
+            <p class="campo campo-linea">
+              <input type="checkbox" id="acepto" name="acepto" required>
+              <label for="acepto">Acepto que usen mis datos para responder esta consulta.</label>
+            </p>
+          </fieldset>
+
+          <p class="campo campo-botones">
+            <button type="submit" class="boton">Enviar solicitud</button>
+            <button type="reset" class="boton boton-linea-oscura">Limpiar</button>
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+    <!-- ============ MAPA EN IFRAME ============ -->
+    <section class="bloque bloque-claro">
+      <div class="contenedor">
+        <h2>Cómo llegar</h2>
+        <p class="bajada">Estamos a dos cuadras del puente Grau, en Yanahuara.</p>
+        <iframe
+          class="mapa"
+          src="https://www.google.com/maps?q=Yanahuara,+Arequipa,+Peru&amp;output=embed"
+          title="Mapa de la oficina de Pregón en Yanahuara, Arequipa">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- ============ HORARIOS ============ -->
+    <section class="bloque">
+      <div class="contenedor">
+        <h2>Horarios de atención</h2>
+        <table class="tabla tabla-angosta">
+          <caption>Atención en oficina y por teléfono</caption>
+          <thead>
+            <tr>
+              <th scope="col">Día</th>
+              <th scope="col">Oficina</th>
+              <th scope="col">Teléfono</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Lunes a viernes</td><td>9:00 – 18:00</td><td>9:00 – 19:00</td></tr>
+            <tr><td>Sábado</td><td>9:00 – 13:00</td><td>9:00 – 13:00</td></tr>
+            <tr><td>Domingo</td><td colspan="2">Cerrado</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="pie">
+    <div class="contenedor pie-rejilla">
+
+      <div>
+        <h3>Pregón</h3>
+        <p>
+          Agencia de publicidad y marketing.<br>
+          Av. Ejército 500, Yanahuara<br>
+          Arequipa, Perú
+        </p>
+        <p class="pie-nota">
+          hola@pregon.pe<br>
+          (054) 123 456
+        </p>
+        <!-- Botones a redes sociales -->
+        <p class="redes">
+          <a href="https://www.facebook.com" target="_blank" rel="noopener"><img src="img/red-facebook.svg" alt="Facebook de Pregón" width="34" height="34"></a>
+          <a href="https://www.instagram.com" target="_blank" rel="noopener"><img src="img/red-instagram.svg" alt="Instagram de Pregón" width="34" height="34"></a>
+          <a href="https://www.tiktok.com" target="_blank" rel="noopener"><img src="img/red-tiktok.svg" alt="TikTok de Pregón" width="34" height="34"></a>
+          <a href="https://www.youtube.com" target="_blank" rel="noopener"><img src="img/red-youtube.svg" alt="Canal de YouTube de Pregón" width="34" height="34"></a>
+        </p>
+      </div>
+
+      <div>
+        <h3>Mapa del sitio</h3>
+        <!-- Enlaces internos a las 9 páginas principales -->
+        <ul class="pie-lista">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="planes.html">Planes</a></li>
+          <li><a href="trabajos.html">Trabajos</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="preguntas.html">Preguntas</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Atención al cliente</h3>
+        <ul class="pie-lista">
+          <li><a href="clientes.html">Registro de clientes</a></li>
+          <li><a href="reclamos.html">Libro de reclamaciones</a></li>
+          <li><a href="recursos.html">Tarifario (versión con frames)</a></li>
+          <li><a href="preguntas.html">Preguntas frecuentes</a></li>
+          <li><a href="cotizador.html">Cotizador en línea</a></li>
+          <li><a href="tu-visita.html">Tu visita</a></li>
+          <li><a href="gestion.html">Panel de gestión</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Enlaces de interés</h3>
+        <!-- Enlaces externos: se abren en una pestaña nueva -->
+        <ul class="pie-lista">
+          <li><a href="https://www.inei.gob.pe" target="_blank" rel="noopener">INEI — estadísticas del Perú</a></li>
+          <li><a href="https://www.indecopi.gob.pe" target="_blank" rel="noopener">Indecopi — protección al consumidor</a></li>
+          <li><a href="https://www.produce.gob.pe" target="_blank" rel="noopener">Ministerio de la Producción</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="contenedor pie-final">
+      <p>Pregón · Arequipa, Perú · Sitio académico · Taller de Programación Web · UTP</p>
+    </div>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>

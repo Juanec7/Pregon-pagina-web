@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Diana con flecha">
+<circle cx="32" cy="32" r="31" fill="#f2f2ef"/>
+  <circle cx="30" cy="34" r="20" fill="#d93b2b"/><circle cx="30" cy="34" r="13" fill="#ffffff"/><circle cx="30" cy="34" r="6" fill="#16223c"/>
+  <path d="M30 34L52 12" stroke="#f2b705" stroke-width="4" stroke-linecap="round"/>
+  <path d="M46 10l7 1 1 7" stroke="#f2b705" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

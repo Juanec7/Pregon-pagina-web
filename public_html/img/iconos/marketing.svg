@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Gráfico de crecimiento">
+<circle cx="32" cy="32" r="31" fill="#f2f2ef"/>
+  <rect x="14" y="36" width="8" height="14" fill="#16223c"/><rect x="26" y="29" width="8" height="21" fill="#16223c"/><rect x="38" y="22" width="8" height="28" fill="#d93b2b"/>
+  <path d="M13 30l12-9 9 5 15-12" stroke="#f2b705" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43 13h7v7" stroke="#f2b705" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

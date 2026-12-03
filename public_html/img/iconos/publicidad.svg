@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Megáfono">
+<circle cx="32" cy="32" r="31" fill="#f2f2ef"/>
+  <path d="M14 27h8l20-11v32L22 37h-8z" fill="#d93b2b"/>
+  <rect x="18" y="37" width="7" height="12" rx="2" fill="#16223c"/>
+  <path d="M47 24c4 4 4 12 0 16M51 20c7 7 7 17 0 24" stroke="#f2b705" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Estrella">
+<circle cx="32" cy="32" r="31" fill="#f2f2ef"/>
+  <path d="M32 9l6.8 14.2 15.5 2-11.4 10.8 2.9 15.4L32 44 18.2 51.4l2.9-15.4L9.7 25.2l15.5-2z" fill="#f2b705" stroke="#16223c" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="32" r="5" fill="#d93b2b"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cohete">
+<circle cx="32" cy="32" r="31" fill="#f2f2ef"/>
+  <path d="M32 8c9 7 12 18 9 30H23c-3-12 0-23 9-30z" fill="#16223c"/>
+  <circle cx="32" cy="24" r="5" fill="#f2b705"/>
+  <path d="M23 32l-7 10h8M41 32l7 10h-8" fill="#d93b2b"/>
+  <path d="M27 42h10l-5 13z" fill="#d93b2b"/><path d="M29.5 42h5L32 50z" fill="#f2b705"/>
+</svg>

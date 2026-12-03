@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" role="img" aria-label="Banner: plan de campana de fiestas patrias">
+  <rect width="960" height="200" fill="#16223c"/>
+  <rect x="0" y="0" width="14" height="200" fill="#d93b2b"/>
+  <circle cx="820" cy="100" r="78" fill="#d93b2b"/>
+  <circle cx="820" cy="100" r="52" fill="#f2b705"/>
+  <text x="820" y="94" font-family="Arial Black, Impact, sans-serif" font-size="30" fill="#16223c" text-anchor="middle">-20%</text>
+  <text x="820" y="122" font-family="Arial, sans-serif" font-size="13" fill="#16223c" text-anchor="middle">hasta el 30/07</text>
+  <text x="52" y="80" font-family="Arial Black, Impact, sans-serif" font-size="38" fill="#f2f2ef">Plan Fiestas Patrias</text>
+  <text x="52" y="118" font-family="Arial, sans-serif" font-size="20" fill="#f2b705">Spot de radio + 3 paneles + redes por un mes</text>
+  <text x="52" y="152" font-family="Arial, sans-serif" font-size="16" fill="#b6c0d4">Cupos limitados para empresas de Arequipa</text>
+</svg>

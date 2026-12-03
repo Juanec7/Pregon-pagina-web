@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-label="Ilustración de un panel publicitario">
+<rect width="520" height="420" rx="6" fill="#f2f2ef"/>
+  <circle cx="420" cy="90" r="50" fill="#f2b705"/>
+  <path d="M0 330 L120 250 L210 300 L330 200 L520 320 L520 420 L0 420z" fill="#cfd5e2"/>
+  <rect x="150" y="300" width="14" height="110" fill="#16223c"/><rect x="330" y="300" width="14" height="110" fill="#16223c"/>
+  <rect x="90" y="120" width="320" height="190" fill="#16223c"/>
+  <rect x="104" y="134" width="292" height="162" fill="#d93b2b"/>
+  <text x="250" y="200" font-family="Arial Black, Impact, sans-serif" font-size="34" fill="#ffffff" text-anchor="middle">Tu marca</text>
+  <text x="250" y="244" font-family="Arial Black, Impact, sans-serif" font-size="34" fill="#f2b705" text-anchor="middle">aquí</text>
+  <rect x="200" y="262" width="100" height="6" fill="#ffffff"/>
+  <path d="M60 410v-40h40v40" fill="#16223c"/><circle cx="80" cy="352" r="16" fill="#f2b705"/>
+  <path d="M430 410v-46h36v46" fill="#d93b2b"/><circle cx="448" cy="346" r="14" fill="#16223c"/>
+</svg>

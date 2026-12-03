@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ojo">
+<circle cx="32" cy="32" r="31" fill="#f2f2ef"/>
+  <path d="M8 32c6-10 14-15 24-15s18 5 24 15c-6 10-14 15-24 15S14 42 8 32z" fill="#16223c"/>
+  <circle cx="32" cy="32" r="10" fill="#f2b705"/><circle cx="32" cy="32" r="4.5" fill="#16223c"/><circle cx="35" cy="29" r="2" fill="#ffffff"/>
+</svg>
